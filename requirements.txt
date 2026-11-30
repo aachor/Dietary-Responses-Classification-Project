@@ -1,0 +1,17 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+imbalanced-learn
+wordcloud
+sentence-transformers
+torch
+transformers
+datasets
+peft
+trl
+bitsandbytes
+accelerate
+huggingface_hub
+openpyxl
