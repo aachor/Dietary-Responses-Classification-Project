@@ -37,7 +37,7 @@ Notebooks are numbered in the order of the analysis.
 | Step | Location | Contents |
 |---|---|---|
 | 0 | `Data_exploration/` | Dataset exploration: demographics, struggles and supportive texts |
-| 1 | `Tradition_ML_models/` | Baseline traditional ML classifiers |
+| 1 | `Traditional_ML_models/` | Baseline traditional ML classifiers |
 | 2 | `Data_exploration_2/` | Word cloud and 4-gram analysis |
 | 3 | `Data_exploration_2/` | Sentence-BERT cosine similarity analysis |
 | 4 | `Traditional_ML_models_subset_training/` | Training on less-overlapping subsets |
